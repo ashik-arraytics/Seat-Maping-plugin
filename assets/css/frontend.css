@@ -1,0 +1,397 @@
+/* Frontend Styles for Seat Mapping Plugin */
+
+.seat-booking-interface {
+	max-width: 100%;
+	margin: 20px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.seat-booking-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+	padding: 15px;
+	background: #f8f9fa;
+	border-radius: 8px;
+	border: 1px solid #dee2e6;
+}
+
+.seat-booking-header h2 {
+	margin: 0;
+	color: #1d2327;
+	font-size: 24px;
+}
+
+.seat-booking-content {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+}
+
+.seat-map-container {
+	flex: 1;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	padding: 20px;
+	overflow: auto;
+}
+
+.booking-controls {
+	width: 300px;
+	flex-shrink: 0;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	padding: 20px;
+}
+
+.selected-seats {
+	margin-bottom: 20px;
+}
+
+.selected-seats h3 {
+	margin: 0 0 10px 0;
+	color: #1d2327;
+	font-size: 18px;
+}
+
+.selected-seats ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.selected-seats li {
+	padding: 8px 12px;
+	background: #e3f2fd;
+	border: 1px solid #bbdefb;
+	border-radius: 4px;
+	margin-bottom: 5px;
+	font-weight: 500;
+}
+
+.booking-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.book-seats-btn {
+	background: #007cba;
+	color: white;
+	border: none;
+	padding: 12px 20px;
+	border-radius: 4px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.book-seats-btn:hover:not(:disabled) {
+	background: #005a87;
+}
+
+.book-seats-btn:disabled {
+	background: #ccc;
+	cursor: not-allowed;
+}
+
+.clear-selection-btn {
+	background: #f0f0f1;
+	color: #1d2327;
+	border: 1px solid #c3c4c7;
+	padding: 10px 20px;
+	border-radius: 4px;
+	font-size: 14px;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.clear-selection-btn:hover:not(:disabled) {
+	background: #e0e0e0;
+}
+
+.clear-selection-btn:disabled {
+	background: #f9f9f9;
+	color: #ccc;
+	cursor: not-allowed;
+}
+
+/* Seat Legend */
+.seat-legend {
+	background: #fff;
+	border: 1px solid #dee2e6;
+	border-radius: 4px;
+	padding: 15px;
+}
+
+.seat-legend h4 {
+	margin: 0 0 10px 0;
+	font-size: 14px;
+	color: #1d2327;
+}
+
+.legend-items {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.legend-item {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.legend-color {
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	border: 1px solid #333;
+}
+
+.legend-label {
+	font-size: 12px;
+	color: #1d2327;
+}
+
+/* Booking Form Modal */
+.booking-form-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 10000;
+}
+
+.booking-form-modal {
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+	max-width: 500px;
+	width: 90%;
+	max-height: 90vh;
+	overflow-y: auto;
+}
+
+.booking-form-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+	border-bottom: 1px solid #dee2e6;
+}
+
+.booking-form-header h3 {
+	margin: 0;
+	color: #1d2327;
+}
+
+.close-btn {
+	background: none;
+	border: none;
+	font-size: 24px;
+	cursor: pointer;
+	color: #666;
+	padding: 0;
+	width: 30px;
+	height: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.close-btn:hover {
+	color: #000;
+}
+
+.booking-form-content {
+	padding: 20px;
+}
+
+.selected-seats-summary {
+	background: #f8f9fa;
+	border: 1px solid #dee2e6;
+	border-radius: 4px;
+	padding: 15px;
+	margin-bottom: 20px;
+}
+
+.selected-seats-summary h4 {
+	margin: 0 0 10px 0;
+	color: #1d2327;
+}
+
+.selected-seats-summary ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.selected-seats-summary li {
+	padding: 5px 0;
+	color: #1d2327;
+}
+
+.booking-form {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.form-group {
+	display: flex;
+	flex-direction: column;
+}
+
+.form-group label {
+	margin-bottom: 5px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.form-group input {
+	padding: 10px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	font-size: 14px;
+	transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+	outline: none;
+	border-color: #007cba;
+	box-shadow: 0 0 0 1px #007cba;
+}
+
+.form-group input.error {
+	border-color: #d63638;
+}
+
+.error-message {
+	color: #d63638;
+	font-size: 12px;
+	margin-top: 5px;
+}
+
+.form-actions {
+	display: flex;
+	gap: 10px;
+	justify-content: flex-end;
+	margin-top: 20px;
+}
+
+.cancel-btn {
+	background: #f0f0f1;
+	color: #1d2327;
+	border: 1px solid #c3c4c7;
+	padding: 10px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.cancel-btn:hover:not(:disabled) {
+	background: #e0e0e0;
+}
+
+.submit-btn {
+	background: #007cba;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.submit-btn:hover:not(:disabled) {
+	background: #005a87;
+}
+
+.submit-btn:disabled {
+	background: #ccc;
+	cursor: not-allowed;
+}
+
+/* Loading and Error States */
+.seat-booking-loading,
+.seat-booking-error,
+.seat-booking-no-layout {
+	text-align: center;
+	padding: 40px 20px;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.seat-booking-loading p,
+.seat-booking-error p,
+.seat-booking-no-layout p {
+	margin: 0;
+	color: #1d2327;
+	font-size: 16px;
+}
+
+.seat-booking-error p {
+	color: #d63638;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.seat-booking-content {
+		flex-direction: column;
+	}
+
+	.booking-controls {
+		width: 100%;
+	}
+
+	.seat-booking-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 15px;
+	}
+
+	.legend-items {
+		justify-content: center;
+	}
+
+	.booking-form-modal {
+		width: 95%;
+		margin: 20px;
+	}
+
+	.form-actions {
+		flex-direction: column;
+	}
+
+	.cancel-btn,
+	.submit-btn {
+		width: 100%;
+	}
+}
+
+@media (max-width: 480px) {
+	.seat-booking-interface {
+		margin: 10px 0;
+	}
+
+	.seat-map-container,
+	.booking-controls {
+		padding: 15px;
+	}
+
+	.booking-form-content {
+		padding: 15px;
+	}
+}

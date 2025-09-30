@@ -1,0 +1,34 @@
+{
+	"name": "seat-mapping-plugin",
+	"version": "1.0.0",
+	"description": "WordPress plugin for visual seat mapping and table reservations",
+	"main": "index.js",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"dev": "wp-scripts start --mode development",
+		"lint:js": "wp-scripts lint-js",
+		"lint:css": "wp-scripts lint-style"
+	},
+	"keywords": [
+		"wordpress",
+		"plugin",
+		"seat-mapping",
+		"reservations",
+		"react",
+		"konva"
+	],
+	"author": "Your Name",
+	"license": "GPL-2.0-or-later",
+	"devDependencies": {
+		"@wordpress/scripts": "^26.0.0"
+	},
+	"dependencies": {
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"konva": "^9.2.0",
+		"react-konva": "^18.2.10",
+		"@wordpress/i18n": "^4.0.0",
+		"@wordpress/api-fetch": "^6.0.0"
+	}
+}
