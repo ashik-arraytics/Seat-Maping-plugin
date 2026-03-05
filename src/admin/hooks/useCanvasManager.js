@@ -102,10 +102,15 @@ export const useCanvasManager = () => {
                 setTables(response.tables || []);
                 setColorSettings(response.colorSettings || layout.colorSettings);
                 saveToHistory({ tables: response.tables || [], colorSettings: response.colorSettings || layout.colorSettings });
+            } else {
+                setTables([]);
+                setColorSettings(layout.colorSettings);
+                saveToHistory({ tables: [], colorSettings: layout.colorSettings });
             }
         } catch (error) {
             console.error('Error loading layout:', error);
-            // Use default layout if loading fails
+            setTables([]);
+            setColorSettings(layout.colorSettings);
             saveToHistory({ tables: [], colorSettings: layout.colorSettings });
         }
     }, [layout.colorSettings, saveToHistory]);
